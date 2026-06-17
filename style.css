@@ -1,0 +1,5 @@
+.error {background-color: red; color:aliceblue; height: max-content;width: max-content;font-size:xx-large}
+body {display:flex; flex-direction:column;justify-content: center;align-items:center; vertical-align: middle; background-color: blueviolet;}
+h1 {-webkit-text-fill-color: hsl(217, 100%, 50%);font-size:25px}
+table {height:auto;width:auto;border-color:blue; background-color: white; text-align: center; overflow:hidden}
+td, th {border: 1px solid}
